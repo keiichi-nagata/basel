@@ -31,7 +31,8 @@
 ※画面はイメージです（すべてサンプルデータ・実際の運用成績ではありません）
 
 ![取引履歴画面イメージ](assets/daytrade-history-mockup.png)
-※画面はイメージです（すべてサンプルデータ・実際の取引記録ではありません）
+※2026年11月19日〜27日の実際の自動売買記録です（本番モード・前引け前に強制決済）。
+過去の実績であり、将来の成果を保証するものではありません
 
 ![チャート画面イメージ](assets/daytrade-chart-mockup.png)
 ※2026年11月26日の実際の自動売買記録です（4475 HENNGE・前引け前に強制決済）。
@@ -446,17 +447,28 @@ where.exe python
     完全にサインアウトしてしまうと動かないため、サインアウトはしないようにしてください）
 
 同じ手順で、以下のタスクも作成します（朝のタスクは上で作成済みです。残り3つについても
-手順6〜11を同様に設定してください。「引数の追加」欄のスクリプト名とログファイル名は、
-タスクごとに下記の通り変えてください）。
+手順6〜11を同様に設定してください。「プログラム/スクリプト」はどれも`cmd.exe`のままで、
+「引数の追加」欄だけ下記の通りタスクごとに変えてください）。
 
 - **朝のタスク**（作成済み、名前例: 「kabu自動ログイン」）: 平日8:00頃に
-  `scripts/auto_login_kabu.py` を実行（ログ: `auto_login_kabu.log`）
+  `scripts/auto_login_kabu.py` を実行
+  ```
+  /c （Pythonのフルパス） scripts\auto_login_kabu.py >> auto_login_kabu.log 2>&1
+  ```
 - **夕方のタスク**（名前例: 「kabu自動終了」）: 平日16:00頃に `scripts/close_kabu.py` を実行
-  （ログ: `close_kabu.log`）
+  ```
+  /c （Pythonのフルパス） scripts\close_kabu.py >> close_kabu.log 2>&1
+  ```
 - **売買本体のタスク**（名前例: 「kabu自動売買」）: 平日9:00頃に
-  `scripts/run_live_once.py` を実行（ログ: `run_live_once.log`）
+  `scripts/run_live_once.py` を実行
+  ```
+  /c （Pythonのフルパス） scripts\run_live_once.py >> run_live_once.log 2>&1
+  ```
 - **前引け強制決済のタスク**（名前例: 「kabu前引け強制決済」）: 平日11:10頃に
-  `scripts/force_close_all.py` を実行（ログ: `force_close_all.log`）
+  `scripts/force_close_all.py` を実行
+  ```
+  /c （Pythonのフルパス） scripts\force_close_all.py >> force_close_all.log 2>&1
+  ```
 
 #### 設定後の確認
 
