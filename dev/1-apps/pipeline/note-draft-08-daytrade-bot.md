@@ -499,9 +499,11 @@ where.exe python
 5. ターミナルで`python scripts/test_kabu_connection.py`を実行し、検証用APIパスワード
    （`KABU_API_PASSWORD_PAPER`）でkabuステーションに接続できること（銘柄情報が取得できること）
    を確認します
-6. 続けて`python scripts/test_kabu_order.py`を実行し、検証用環境で実際に1件テスト注文を
-   出してみます。kabuステーションの検証用の画面で、注文が通っていることを確認してください
-   （本物のお金は動きません）
+6. 続けて`python scripts/test_kabu_order.py`を実行し、検証用環境にテスト注文を送ります
+   （本物のお金は動きません）。このスクリプトの出力に`"Result": 0`と表示されれば、注文の
+   形式が正しいことの確認は完了です。検証用環境は注文の形式チェックまでしか行わない仕様
+   のため、`OrderId`は常に`null`、続く`GET /orders`の結果も空（`[]`）になりますが、これは
+   正常な挙動です（kabuステーションの画面・取引履歴にもこのテスト注文は記録されません）
    > ℹ️ 設定画面の運用モードを「検証用API」に切り替えても、タスクスケジューラで動く
    > `run_live_once.py`自体の挙動は変わりません（③本番モードでのみ動作する設計のため）。
    > 検証用環境での動作確認は、上記の`test_kabu_connection.py`・`test_kabu_order.py`を
