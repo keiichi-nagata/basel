@@ -1,0 +1,406 @@
+{
+  "week": "2026-W48",
+  "range": {
+    "from": "2026-11-23",
+    "to": "2026-11-29"
+  },
+  "collected_at": "2026-12-02T14:03:49+09:00",
+  "sources": {
+    "tver": {
+      "count": 10,
+      "fetched_at": "2026-12-02T14:03:49+09:00"
+    },
+    "netflix": {
+      "url": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv",
+      "count": 10,
+      "fetched_at": "2026-12-02T14:03:49+09:00"
+    },
+    "google_trends": {
+      "timeframe": "now 7-d",
+      "geo": "JP",
+      "count": 14,
+      "fetched_at": "2026-12-02T14:03:49+09:00"
+    },
+    "tmdb": {
+      "attribution": "This product uses the TMDB API and JustWatch data but is not endorsed or certified by TMDB or JustWatch.",
+      "fetched_at": "2026-12-02T14:03:49+09:00"
+    }
+  },
+  "excluded": [
+    {
+      "title": "Picturelogue ï½Escape From Oogiri Labyrinthï½",
+      "matched": null,
+      "reason": "手動除外"
+    },
+    {
+      "title": "薬屋のひとりごと",
+      "matched": "薬屋のひとりごと",
+      "reason": "アニメ"
+    },
+    {
+      "title": "Last One Standing",
+      "matched": "Last One Standing",
+      "reason": "リアリティ"
+    },
+    {
+      "title": "フールナイト",
+      "matched": "フールナイト",
+      "reason": "アニメ"
+    }
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "title": "VIVANT",
+      "source_title": "VIVANT",
+      "broadcaster": "TBS",
+      "composite_score": 70.0,
+      "components": {
+        "A_tver": {
+          "rank": 7,
+          "score": 40.0
+        },
+        "B_netflix": null,
+        "C_trends": 100.0
+      },
+      "tmdb_id": 218038,
+      "matched_title": "VIVANT",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 2,
+        "aired": 14,
+        "total": 25,
+        "uncertain": false
+      },
+      "overview": "丸菱商事に勤める乃木憂助（堺雅人）は、誤送金された１３０億円を取り戻すべく、送金先であるバルカ共和国へ向かった。その後、乃木は誤送金の犯人だと疑われ、１３０億円を取り戻さなければ懲戒解雇の危機に…！そんな中、バルカで爆発に巻き込まれた乃木は、爆破犯に間違えられ、バルカ警察に追われる羽目となる。現地で出会った公安警察の野崎守（阿部寛）と医師の柚木薫（二階堂ふみ）と共に、乃木はバルカを脱出するために奔走する…。果たして乃木は、１３０億円を取り戻すことができるのか？そして、鍵を握る「VIVANT」とは一体何なのか？",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        },
+        {
+          "name": "Amazon Prime Video",
+          "affiliate": "linked"
+        },
+        {
+          "name": "Disney+",
+          "affiliate": "none"
+        },
+        {
+          "name": "Hulu",
+          "affiliate": "pending"
+        },
+        {
+          "name": "U-NEXT",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2023-07-16"
+    },
+    {
+      "rank": 2,
+      "title": "南田南弁護士は天才肌",
+      "source_title": "南田南弁護士は天才肌",
+      "broadcaster": "カンテレ",
+      "composite_score": 68.9,
+      "components": {
+        "A_tver": {
+          "rank": 1,
+          "score": 100.0
+        },
+        "B_netflix": {
+          "rank": 1,
+          "weeks": 6,
+          "score": 100.0
+        },
+        "C_trends": 6.7
+      },
+      "tmdb_id": 332713,
+      "matched_title": "南田南弁護士は天才肌",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 7,
+        "total": 10,
+        "uncertain": false
+      },
+      "overview": "芦田愛菜演じる自閉症スペクトラム症の新人弁護士･南田南が、周囲の人々を巻き込みながら弁護士として奮闘するハートフル法廷ドラマ！同僚や友人、家族とのつながりを通して、弁護士として、そして一人の人間として成長していく姿にご注目！",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        }
+      ],
+      "first_air_date": "2026-10-19"
+    },
+    {
+      "rank": 3,
+      "title": "救命病棟24時",
+      "source_title": "救命病棟24時",
+      "broadcaster": "フジテレビ",
+      "composite_score": 48.5,
+      "components": {
+        "A_tver": {
+          "rank": 2,
+          "score": 90.0
+        },
+        "B_netflix": null,
+        "C_trends": 6.9
+      },
+      "tmdb_id": 36409,
+      "matched_title": "救命病棟24時",
+      "match_confidence": "low",
+      "episodes": {
+        "season": 6,
+        "aired": 8,
+        "total": 58,
+        "uncertain": true
+      },
+      "overview": "『救命病棟24時』（きゅうめいびょうとうにじゅうよじ、EMERGENCY ROOM 24HOURS）は、1999年からフジテレビ系で断続的に放送されていた医療ドラマのシリーズ。\n\n救命救急センターを舞台に、外科医・進藤一生と第1シリーズでは配属されたばかりの研修医・小島楓、第2シリーズでは転属間もない心臓外科医・香坂たまきとの葛藤・対立や生命の現場を支えるスタッフたちの戦い、そして患者と家族の交流などを人間性豊かに描いた作品である。\n\n第2シリーズでは学長選挙や出世争い、派閥抗争、院内孤立なども描き、テレビドラマ的なバラエティ要素も取り入れつつ、トリアージや脳死移植を扱った話も挿入された。第3シリーズでは災害医療を描いたものであり東京が大震災に見舞われるという想定シミュレーション要素を取り入れ、第4シリーズでは救命医療の現状を描いたものであり医師不足など救急医療の厳しい現実を取り入れた。また、第1・2シリーズは、本作と同じく江口洋介が主演を務めた「モナリザの微笑」と微妙にリンクしており、進藤と堺（演：杉本哲太）が同じような構図で対決しているシーンが見受けられるほか、特に第2シリーズにはモナリザ関係者が医師役で多数出演している。\n\n全シリーズ通じて主題歌はDREAMS COME TRUEの楽曲が起用され、中村正人は第1・第2シリーズにて音楽を担当している。",
+      "providers_jp": [
+        {
+          "name": "Amazon Prime Video",
+          "affiliate": "linked"
+        },
+        {
+          "name": "Disney+",
+          "affiliate": "none"
+        },
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "1999-01-05"
+    },
+    {
+      "rank": 4,
+      "title": "LOST10",
+      "source_title": "LOST10",
+      "broadcaster": "TBS",
+      "composite_score": 46.8,
+      "components": {
+        "A_tver": {
+          "rank": 6,
+          "score": 50.0
+        },
+        "B_netflix": {
+          "rank": 3,
+          "weeks": 7,
+          "score": 80.0
+        },
+        "C_trends": 10.3
+      },
+      "tmdb_id": 329490,
+      "matched_title": "LOST10",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 7,
+        "total": 10,
+        "uncertain": false
+      },
+      "overview": "物語の舞台は、北海道の壮大で過酷な大自然。登山ツアー中に起こった遭難事故、通称「支樺岳事件」の真相を追うことから、すべては始まる。食い違う関係者の証言、裏切り、巨大権力、試される絆･･････幾重もの「ロスト」から導き出される真実から、彼らは何を掴み取るのか――？",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        }
+      ],
+      "first_air_date": "2026-10-16"
+    },
+    {
+      "rank": 5,
+      "title": "プルンギル －青の道－",
+      "source_title": "The Blue Road",
+      "broadcaster": null,
+      "composite_score": 45.2,
+      "components": {
+        "A_tver": null,
+        "B_netflix": {
+          "rank": 2,
+          "weeks": 2,
+          "score": 90.0
+        },
+        "C_trends": 0.5
+      },
+      "tmdb_id": 300523,
+      "matched_title": "プルンギル －青の道－",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 8,
+        "total": 8,
+        "uncertain": false
+      },
+      "overview": "国境を越えて起きた連続猟奇殺人事件。手がかりは、現場に残された謎のメッセージ。2人の刑事は協力して捜査にあたるが、やがていびつな真実が浮かび上がる…。",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        }
+      ],
+      "first_air_date": "2026-11-20"
+    },
+    {
+      "rank": 6,
+      "title": "いろはの恋は時代をかける",
+      "source_title": "いろはの恋は時代をかける",
+      "broadcaster": "TBS",
+      "composite_score": 41.0,
+      "components": {
+        "A_tver": {
+          "rank": 3,
+          "score": 80.0
+        },
+        "B_netflix": null,
+        "C_trends": 2.1
+      },
+      "tmdb_id": 334678,
+      "matched_title": "いろはの恋は時代をかける",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 8,
+        "total": 8,
+        "uncertain": false
+      },
+      "overview": "令和の小学校教師に江戸娘の魂がタイムスリップ！？",
+      "providers_jp": [
+        {
+          "name": "U-NEXT",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-13"
+    },
+    {
+      "rank": 7,
+      "title": "妻を引退します",
+      "source_title": "妻を引退します",
+      "broadcaster": "テレ東",
+      "composite_score": 35.4,
+      "components": {
+        "A_tver": {
+          "rank": 4,
+          "score": 70.0
+        },
+        "B_netflix": null,
+        "C_trends": 0.8
+      },
+      "tmdb_id": 334319,
+      "matched_title": "妻を引退します",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 4,
+        "total": 4,
+        "uncertain": false
+      },
+      "overview": "かつて天才子役として一世を風靡するも、現在は芸能界を引退し一児の母として幸せな結婚生活を送っていた鮎川穂奈未(朝日奈央)。芸能事務所を運営する夫・蓮也の勧めで娘・美由を子役デビューさせるが、旬の人気俳優・泉舞花(新川優愛)とのCM撮影中に、スタジオの階段から転落し、意識不明の重体に陥ってしまう。偶然事故現場に居合わせた穂奈未の幼馴染で人気俳優の和久井昴から、娘の事故の原因が“夫の不倫”だと聞かされる。娘の事故と夫の裏切り――――。絶望の淵に立たされた穂奈未は真実を突き止めるため、スター俳優に返り咲くことを決意。「妻」を引退し復讐の鬼と化した穂奈未の復讐劇は、やがて芸能界全体を巻き込んでいく。",
+      "providers_jp": [
+        {
+          "name": "U-NEXT",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-05"
+    },
+    {
+      "rank": 8,
+      "title": "kiDnap GAME",
+      "source_title": "kiDnap GAME",
+      "broadcaster": "フジテレビ",
+      "composite_score": 30.3,
+      "components": {
+        "A_tver": {
+          "rank": 5,
+          "score": 60.0
+        },
+        "B_netflix": null,
+        "C_trends": 0.6
+      },
+      "tmdb_id": 320513,
+      "matched_title": "kiDnap GAME",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 8,
+        "total": 11,
+        "uncertain": false
+      },
+      "overview": "アジア7都市で同時多発誘拐事件が発生するところから物語は始まる。東京、ソウル、マニラ、バンコク、台北、シンガポール、那覇、世界中で事件がセンセーショナルに報道される中、被害者の家族のもとに1通のメールが届く。「kiDnap GAMEにエントリーされました。愛する人を救うために、どこまでできますか？救われるのは一人だけ」。このゲームの出場者にはそれぞれ異なる指令が出され、大切な人を救うためには、他の出場者より先に指令をクリアしなければならない。国籍も経歴も宗教も違う7人は、なぜゲームの出場者になってしまったのか？このサバイバルゲームを主催しているのは誰なのか？その目的は…？極限状態の中で繰り広げられる“命懸け”のゲーム「kiDnap GAME」が開幕―――。",
+      "providers_jp": [],
+      "first_air_date": "2026-10-06"
+    },
+    {
+      "rank": 9,
+      "title": "ポリティカルパン",
+      "source_title": "PoliticaLupin",
+      "broadcaster": null,
+      "composite_score": 24.2,
+      "components": {
+        "A_tver": null,
+        "B_netflix": {
+          "rank": 7,
+          "weeks": 8,
+          "score": 40.0
+        },
+        "C_trends": 8.5
+      },
+      "tmdb_id": 332261,
+      "matched_title": "ポリティカルパン",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 8,
+        "total": 10,
+        "uncertain": false
+      },
+      "overview": "これは政界を舞台にした「怪盗エンターテイメント」物語である。物語は架空の国を舞台に、「史上最強の女ルパン」として知られる如月弥生（石原さとみ）が、激動の政界に潜入し、エリート政治家たちを出し抜き、怪しげな「政治資金」を暴き出し、華々しく盗み出す姿を描く。一方、政界の混乱に巻き込まれた政治家の娘、雅（河合由美）との間に、繊細で予測不可能な関係が芽生えていく。",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        },
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-07"
+    },
+    {
+      "rank": 10,
+      "title": "お前のほうからキスしてくれよ",
+      "source_title": "お前のほうからキスしてくれよ",
+      "broadcaster": "フジテレビ",
+      "composite_score": 15.4,
+      "components": {
+        "A_tver": {
+          "rank": 8,
+          "score": 30.0
+        },
+        "B_netflix": null,
+        "C_trends": 0.8
+      },
+      "tmdb_id": 330370,
+      "matched_title": "お前のほうからキスしてくれよ",
+      "match_confidence": "low",
+      "episodes": {
+        "season": 1,
+        "aired": 6,
+        "total": 8,
+        "uncertain": true
+      },
+      "overview": "",
+      "providers_jp": [
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-20"
+    }
+  ]
+}
