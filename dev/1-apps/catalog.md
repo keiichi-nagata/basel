@@ -13,9 +13,10 @@
 | 5 | 家族アルバムアプリの入手・公開ガイド＆Claude Codeカスタマイズ手順 | 2026-09-01 | ¥1,200 | 0 | ¥0 | https://github.com/basel5freedom/family-album | https://github.com/keiichi-nagata/family-album（非公開） | https://note.com/basel5/n/ncbc5331a45b2 |
 | 6 | 旅のしおりアプリの入手・公開ガイド＆Claude Codeカスタマイズ手順 | 2026-09-08 | ¥1,200 | 0 | ¥0 | https://github.com/basel5freedom/tabi-no-shiori | https://github.com/keiichi-nagata/tabi-no-shiori（`C:\Claude\プライベート\旅のしおり`） | https://note.com/basel5/n/n72ad0d071fc1 |
 | 7 | おすすめ株アプリ（毎朝AIが値上がりしそうな株を教える）の作り方 | 2026-12-05 | ¥12,000 | 0 | ¥0 | https://github.com/basel5freedom/ai-stock | https://github.com/keiichi-nagata/investment-apps（`stock-app`、非公開） | https://note.com/basel5/n/n998786335d0a |
-| 8 | デイトレード完全自動化（kabuステーションAPI）のやり方 | 【準備中】 | 【未定】 | 0 | ¥0 | https://github.com/basel5freedom/daytrade | https://github.com/keiichi-nagata/investment-apps（`daytrade-bot`、非公開） | 【準備中】 |
+| 8 | デイトレード完全自動化（kabuステーションAPI）のやり方 | 2026-12-05 | ¥12,000 | 0 | ¥0 | https://github.com/basel5freedom/daytrade | https://github.com/keiichi-nagata/investment-apps（`daytrade-bot`、非公開） | https://note.com/basel5/n/n8ca551e15448 |
+| 9 | 三菱UFJ eスマート証券の口座開設〜信用取引〜kabuステーションAPI設定〜パスキー登録（無料） | 2026-12-05 | 無料 | - | ¥0 | なし（手順記事のみ・対象アプリなし） | なし | https://note.com/basel5/n/n7775fa5ec530 |
 
-売上0円（2026-09-05時点、社長確認。6本目は9/8公開のため未計測）。7本公開済み（8/13〜12/5）＋準備中1本（#8）。#は公開順。
+売上0円（2026-09-05時点、社長確認。6本目は9/8公開のため未計測）。9本公開済み（8/13〜12/5、うち#9は無料）。#は公開順。
 **公開リポジトリはすべて `basel5freedom`**（実リポジトリで確認済み）。
 
 ### #7-8（投資・トレード系）についての注意
