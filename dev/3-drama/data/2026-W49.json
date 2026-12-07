@@ -1,0 +1,394 @@
+{
+  "week": "2026-W49",
+  "range": {
+    "from": "2026-11-30",
+    "to": "2026-12-06"
+  },
+  "collected_at": "2026-12-07T11:09:24+09:00",
+  "sources": {
+    "tver": {
+      "count": 10,
+      "fetched_at": "2026-12-07T11:09:24+09:00"
+    },
+    "netflix": {
+      "url": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv",
+      "count": 10,
+      "fetched_at": "2026-12-07T11:09:24+09:00"
+    },
+    "google_trends": {
+      "timeframe": "now 7-d",
+      "geo": "JP",
+      "count": 15,
+      "fetched_at": "2026-12-07T11:09:24+09:00"
+    },
+    "tmdb": {
+      "attribution": "This product uses the TMDB API and JustWatch data but is not endorsed or certified by TMDB or JustWatch.",
+      "fetched_at": "2026-12-07T11:09:24+09:00"
+    }
+  },
+  "excluded": [
+    {
+      "title": "薬屋のひとりごと",
+      "matched": "薬屋のひとりごと",
+      "reason": "アニメ"
+    },
+    {
+      "title": "Last One Standing",
+      "matched": "Last One Standing",
+      "reason": "リアリティ"
+    },
+    {
+      "title": "フールナイト",
+      "matched": "フールナイト",
+      "reason": "アニメ"
+    }
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "title": "俺たちの箱根駅伝",
+      "source_title": "俺たちの箱根駅伝",
+      "broadcaster": "日テレ",
+      "composite_score": 94.4,
+      "components": {
+        "A_tver": {
+          "rank": 1,
+          "score": 100.0
+        },
+        "B_netflix": null,
+        "C_trends": 88.8
+      },
+      "tmdb_id": 311955,
+      "matched_title": "俺たちの箱根駅伝",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 8,
+        "total": 10,
+        "uncertain": false
+      },
+      "overview": "「箱根駅伝」。その本選出場をかけた運命の予選大会。注目は、2年連続で本選出場を逃し、3年ぶりの“箱根復帰”を目指す古豪・明誠学院大学。ケガから復帰した4年生エースが本来の力を発揮できさえすれば、本選出場はほぼ確実──そう誰もが考えていた。しかしレース当日、明誠学院の前に立ちはだかったのは、幾度となくチームの夢を打ち破いてきた「箱根の魔物」。果たして、明誠学院大学は、再び箱根駅伝本選のスタートラインに立つことはできるのか。一方、放送まで3カ月を切った「箱根駅伝中継」を担う大日テレビ・スポーツ局。チーフプロデューサーの徳重亮は、編成局長から突きつけられた無理難題に頭を抱えていた。次々と押し寄せる不測の事態の中で、徳重は決断を迫られ責任を背負いながら、放送当日へと突き進んでいく。持てる力のすべてを振り絞って走る選手たちと、それを一瞬も逃すまいと届けようとするテレビ中継スタッフたち。箱根にすべてをかける者たちの、熱き闘いの幕が上がる!!",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        },
+        {
+          "name": "Hulu",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-10"
+    },
+    {
+      "rank": 2,
+      "title": "LOST10",
+      "source_title": "LOST10",
+      "broadcaster": "TBS",
+      "composite_score": 90.0,
+      "components": {
+        "A_tver": {
+          "rank": 2,
+          "score": 90.0
+        },
+        "B_netflix": {
+          "rank": 3,
+          "weeks": 7,
+          "score": 80.0
+        },
+        "C_trends": 100.0
+      },
+      "tmdb_id": 329490,
+      "matched_title": "LOST10",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 8,
+        "total": 10,
+        "uncertain": false
+      },
+      "overview": "物語の舞台は、北海道の壮大で過酷な大自然。登山ツアー中に起こった遭難事故、通称「支樺岳事件」の真相を追うことから、すべては始まる。食い違う関係者の証言、裏切り、巨大権力、試される絆･･････幾重もの「ロスト」から導き出される真実から、彼らは何を掴み取るのか――？",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        }
+      ],
+      "first_air_date": "2026-10-16"
+    },
+    {
+      "rank": 3,
+      "title": "南田南弁護士は天才肌",
+      "source_title": "南田南弁護士は天才肌",
+      "broadcaster": "カンテレ",
+      "composite_score": 67.8,
+      "components": {
+        "A_tver": {
+          "rank": 6,
+          "score": 50.0
+        },
+        "B_netflix": {
+          "rank": 1,
+          "weeks": 6,
+          "score": 100.0
+        },
+        "C_trends": 53.5
+      },
+      "tmdb_id": 332713,
+      "matched_title": "南田南弁護士は天才肌",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 7,
+        "total": 10,
+        "uncertain": false
+      },
+      "overview": "芦田愛菜演じる自閉症スペクトラム症の新人弁護士･南田南が、周囲の人々を巻き込みながら弁護士として奮闘するハートフル法廷ドラマ！同僚や友人、家族とのつながりを通して、弁護士として、そして一人の人間として成長していく姿にご注目！",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        }
+      ],
+      "first_air_date": "2026-10-19"
+    },
+    {
+      "rank": 4,
+      "title": "ポリティカルパン",
+      "source_title": "PoliticaLupin",
+      "broadcaster": null,
+      "composite_score": 55.1,
+      "components": {
+        "A_tver": null,
+        "B_netflix": {
+          "rank": 7,
+          "weeks": 8,
+          "score": 40.0
+        },
+        "C_trends": 70.2
+      },
+      "tmdb_id": 332261,
+      "matched_title": "ポリティカルパン",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 8,
+        "total": 10,
+        "uncertain": false
+      },
+      "overview": "これは政界を舞台にした「怪盗エンターテイメント」物語である。物語は架空の国を舞台に、「史上最強の女ルパン」として知られる如月弥生（石原さとみ）が、激動の政界に潜入し、エリート政治家たちを出し抜き、怪しげな「政治資金」を暴き出し、華々しく盗み出す姿を描く。一方、政界の混乱に巻き込まれた政治家の娘、雅（河合由美）との間に、繊細で予測不可能な関係が芽生えていく。",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        },
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-07"
+    },
+    {
+      "rank": 5,
+      "title": "あにいもうと",
+      "source_title": "あにいもうと",
+      "broadcaster": "テレビ朝日",
+      "composite_score": 53.2,
+      "components": {
+        "A_tver": {
+          "rank": 3,
+          "score": 80.0
+        },
+        "B_netflix": null,
+        "C_trends": 26.4
+      },
+      "tmdb_id": 334856,
+      "matched_title": "あにいもうと",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 7,
+        "total": 7,
+        "uncertain": false
+      },
+      "overview": "《医師》と《患者の兄》の禁断愛。 消えない罪。消せない恋。封印したはずの愛と疑惑が、３年の時を経て再び…２組の《兄・妹》の切ない運命が交錯する禁断のラブ・サスペンスが開幕！",
+      "providers_jp": [
+        {
+          "name": "TELASA",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-17"
+    },
+    {
+      "rank": 6,
+      "title": "プルンギル －青の道－",
+      "source_title": "The Blue Road",
+      "broadcaster": null,
+      "composite_score": 45.8,
+      "components": {
+        "A_tver": null,
+        "B_netflix": {
+          "rank": 2,
+          "weeks": 2,
+          "score": 90.0
+        },
+        "C_trends": 1.6
+      },
+      "tmdb_id": 300523,
+      "matched_title": "プルンギル －青の道－",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 8,
+        "total": 8,
+        "uncertain": false
+      },
+      "overview": "国境を越えて起きた連続猟奇殺人事件。手がかりは、現場に残された謎のメッセージ。2人の刑事は協力して捜査にあたるが、やがていびつな真実が浮かび上がる…。",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        }
+      ],
+      "first_air_date": "2026-11-20"
+    },
+    {
+      "rank": 7,
+      "title": "はだかんぼうたち",
+      "source_title": "はだかんぼうたち",
+      "broadcaster": "テレビ朝日",
+      "composite_score": 44.6,
+      "components": {
+        "A_tver": {
+          "rank": 4,
+          "score": 70.0
+        },
+        "B_netflix": null,
+        "C_trends": 19.3
+      },
+      "tmdb_id": 333068,
+      "matched_title": "はだかんぼうたち",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 10,
+        "total": null,
+        "uncertain": true
+      },
+      "overview": "惹かれるままに女性と無邪気に夜を重ねる靴職人の鯖崎\n\n10歳年上の歯科医・桃に都合の良い“恋人もどきの関係”を求める一方、\n\n桃の親友で3児の母・響子にも興味を持ち――\n\n危険で赤裸々な大人の三角関係が幕を開ける",
+      "providers_jp": [
+        {
+          "name": "TELASA",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-03"
+    },
+    {
+      "rank": 8,
+      "title": "救命病棟24時",
+      "source_title": "救命病棟24時",
+      "broadcaster": "フジテレビ",
+      "composite_score": 43.1,
+      "components": {
+        "A_tver": {
+          "rank": 8,
+          "score": 30.0
+        },
+        "B_netflix": null,
+        "C_trends": 56.3
+      },
+      "tmdb_id": 36409,
+      "matched_title": "救命病棟24時",
+      "match_confidence": "low",
+      "episodes": {
+        "season": 6,
+        "aired": 8,
+        "total": 58,
+        "uncertain": true
+      },
+      "overview": "『救命病棟24時』（きゅうめいびょうとうにじゅうよじ、EMERGENCY ROOM 24HOURS）は、1999年からフジテレビ系で断続的に放送されていた医療ドラマのシリーズ。\n\n救命救急センターを舞台に、外科医・進藤一生と第1シリーズでは配属されたばかりの研修医・小島楓、第2シリーズでは転属間もない心臓外科医・香坂たまきとの葛藤・対立や生命の現場を支えるスタッフたちの戦い、そして患者と家族の交流などを人間性豊かに描いた作品である。\n\n第2シリーズでは学長選挙や出世争い、派閥抗争、院内孤立なども描き、テレビドラマ的なバラエティ要素も取り入れつつ、トリアージや脳死移植を扱った話も挿入された。第3シリーズでは災害医療を描いたものであり東京が大震災に見舞われるという想定シミュレーション要素を取り入れ、第4シリーズでは救命医療の現状を描いたものであり医師不足など救急医療の厳しい現実を取り入れた。また、第1・2シリーズは、本作と同じく江口洋介が主演を務めた「モナリザの微笑」と微妙にリンクしており、進藤と堺（演：杉本哲太）が同じような構図で対決しているシーンが見受けられるほか、特に第2シリーズにはモナリザ関係者が医師役で多数出演している。\n\n全シリーズ通じて主題歌はDREAMS COME TRUEの楽曲が起用され、中村正人は第1・第2シリーズにて音楽を担当している。",
+      "providers_jp": [
+        {
+          "name": "Amazon Prime Video",
+          "affiliate": "linked"
+        },
+        {
+          "name": "Disney+",
+          "affiliate": "none"
+        },
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "1999-01-05"
+    },
+    {
+      "rank": 9,
+      "title": "再生のウズメ",
+      "source_title": "再生のウズメ",
+      "broadcaster": "フジテレビ",
+      "composite_score": 35.1,
+      "components": {
+        "A_tver": {
+          "rank": 5,
+          "score": 60.0
+        },
+        "B_netflix": null,
+        "C_trends": 10.2
+      },
+      "tmdb_id": 334373,
+      "matched_title": "再生のウズメ",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 1,
+        "total": 1,
+        "uncertain": false
+      },
+      "overview": "元子役の田村ウズメは、28歳の時、ある出来事がきっかけで家にこもるように……それから12年。同級生たちが家庭を築く中、家で自堕落な日々を送るウズメを見かねた母・咲子は「便利屋」を呼び、部屋の片付けを依頼する。やってきたのは便利屋・救ちゃんの代表・興梠。この出会いがウズメの人生を大きく変えていくことになる。",
+      "providers_jp": [
+        {
+          "name": "U-NEXT",
+          "affiliate": "pending"
+        },
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-03"
+    },
+    {
+      "rank": 10,
+      "title": "Picturelogue ï½Escape From Oogiri Labyrinthï½",
+      "source_title": "Picturelogue ï½Escape From Oogiri Labyrinthï½",
+      "broadcaster": null,
+      "composite_score": 35.0,
+      "components": {
+        "A_tver": null,
+        "B_netflix": {
+          "rank": 4,
+          "weeks": 1,
+          "score": 70.0
+        },
+        "C_trends": 0.1
+      },
+      "tmdb_id": null,
+      "matched_title": null,
+      "match_confidence": "low",
+      "episodes": {
+        "season": null,
+        "aired": null,
+        "total": null,
+        "uncertain": true
+      },
+      "overview": "",
+      "providers_jp": [],
+      "first_air_date": ""
+    }
+  ]
+}
