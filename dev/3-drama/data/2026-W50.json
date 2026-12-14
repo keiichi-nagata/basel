@@ -4,26 +4,26 @@
     "from": "2026-12-07",
     "to": "2026-12-13"
   },
-  "collected_at": "2026-12-14T11:52:00+09:00",
+  "collected_at": "2026-12-14T18:13:59+09:00",
   "sources": {
     "tver": {
       "count": 10,
-      "fetched_at": "2026-12-14T11:52:00+09:00"
+      "fetched_at": "2026-12-14T18:13:59+09:00"
     },
     "netflix": {
       "url": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv",
       "count": 10,
-      "fetched_at": "2026-12-14T11:52:00+09:00"
+      "fetched_at": "2026-12-14T18:13:59+09:00"
     },
     "google_trends": {
       "timeframe": "now 7-d",
       "geo": "JP",
       "count": 12,
-      "fetched_at": "2026-12-14T11:52:00+09:00"
+      "fetched_at": "2026-12-14T18:13:59+09:00"
     },
     "tmdb": {
       "attribution": "This product uses the TMDB API and JustWatch data but is not endorsed or certified by TMDB or JustWatch.",
-      "fetched_at": "2026-12-14T11:52:00+09:00"
+      "fetched_at": "2026-12-14T18:13:59+09:00"
     }
   },
   "excluded": [
@@ -113,7 +113,7 @@
       "title": "LOST10",
       "source_title": "LOST10",
       "broadcaster": "TBS",
-      "composite_score": 56.5,
+      "composite_score": 56.7,
       "components": {
         "A_tver": {
           "rank": 2,
@@ -124,7 +124,7 @@
           "weeks": 8,
           "score": 70.0
         },
-        "C_trends": 9.5
+        "C_trends": 10.0
       },
       "tmdb_id": 329490,
       "matched_title": "LOST10",
@@ -149,14 +149,14 @@
       "title": "俺たちの箱根駅伝",
       "source_title": "俺たちの箱根駅伝",
       "broadcaster": "日テレ",
-      "composite_score": 54.1,
+      "composite_score": 54.2,
       "components": {
         "A_tver": {
           "rank": 1,
           "score": 100.0
         },
         "B_netflix": null,
-        "C_trends": 8.2
+        "C_trends": 8.5
       },
       "tmdb_id": 311955,
       "matched_title": "俺たちの箱根駅伝",
@@ -196,7 +196,7 @@
           "weeks": 7,
           "score": 80.0
         },
-        "C_trends": 6.1
+        "C_trends": 6.2
       },
       "tmdb_id": 332713,
       "matched_title": "南田南弁護士は天才肌",
@@ -253,14 +253,14 @@
       "title": "はだかんぼうたち",
       "source_title": "はだかんぼうたち",
       "broadcaster": "テレビ朝日",
-      "composite_score": 35.8,
+      "composite_score": 35.9,
       "components": {
         "A_tver": {
           "rank": 4,
           "score": 70.0
         },
         "B_netflix": null,
-        "C_trends": 1.6
+        "C_trends": 1.7
       },
       "tmdb_id": 333068,
       "matched_title": "はだかんぼうたち",
@@ -285,14 +285,14 @@
       "title": "救命病棟24時",
       "source_title": "救命病棟24時",
       "broadcaster": "フジテレビ",
-      "composite_score": 27.4,
+      "composite_score": 27.5,
       "components": {
         "A_tver": {
           "rank": 6,
           "score": 50.0
         },
         "B_netflix": null,
-        "C_trends": 4.9
+        "C_trends": 5.0
       },
       "tmdb_id": 36409,
       "matched_title": "救命病棟24時",
@@ -325,14 +325,14 @@
       "title": "波うららかに、めおと日和",
       "source_title": "波うららかに、めおと日和",
       "broadcaster": "フジテレビ",
-      "composite_score": 21.9,
+      "composite_score": 22.0,
       "components": {
         "A_tver": {
           "rank": 7,
           "score": 40.0
         },
         "B_netflix": null,
-        "C_trends": 3.8
+        "C_trends": 4.0
       },
       "tmdb_id": 287338,
       "matched_title": "波うららかに、めおと日和",
@@ -354,35 +354,39 @@
     },
     {
       "rank": 9,
-      "title": "アナログナース～デジタルってなんなんだよ！？～",
-      "source_title": "アナログナース～デジタルってなんなんだよ!?～",
-      "broadcaster": "テレビ朝日",
-      "composite_score": 15.0,
+      "title": "ポリティカルパン",
+      "source_title": "ポリティカルパン",
+      "broadcaster": "フジテレビ",
+      "composite_score": 17.7,
       "components": {
         "A_tver": {
           "rank": 8,
           "score": 30.0
         },
         "B_netflix": null,
-        "C_trends": 0.0
+        "C_trends": 5.4
       },
-      "tmdb_id": 334253,
-      "matched_title": "アナログナース～デジタルってなんなんだよ！？～",
+      "tmdb_id": 332261,
+      "matched_title": "ポリティカルパン",
       "match_confidence": "ok",
       "episodes": {
         "season": 1,
-        "aired": 8,
-        "total": 9,
+        "aired": 9,
+        "total": 10,
         "uncertain": false
       },
-      "overview": "大AI時代に突入した今、高度なシステムが、医療を管理する時代に――ひとりの看護師が、生まれた。データに表れないわずかな異変に気づき、記録は手書きにこだわる。たとえ電気がなくても――たとえAIが答えを出せなくても――患者を救えるナースがいる。最強のフリーランス看護師・那須田灯。気をつけないといけない。そのナースの給料は――現金払いだ。なぜ彼女は“アナログ”にこだわるのか――。その謎は誰も知らない‥‥",
+      "overview": "これは政界を舞台にした「怪盗エンターテイメント」物語である。物語は架空の国を舞台に、「史上最強の女ルパン」として知られる如月弥生（石原さとみ）が、激動の政界に潜入し、エリート政治家たちを出し抜き、怪しげな「政治資金」を暴き出し、華々しく盗み出す姿を描く。一方、政界の混乱に巻き込まれた政治家の娘、雅（河合由美）との間に、繊細で予測不可能な関係が芽生えていく。",
       "providers_jp": [
         {
-          "name": "TELASA",
+          "name": "Netflix",
+          "affiliate": "none"
+        },
+        {
+          "name": "FOD",
           "affiliate": "pending"
         }
       ],
-      "first_air_date": "2026-10-22"
+      "first_air_date": "2026-10-07"
     },
     {
       "rank": 10,
