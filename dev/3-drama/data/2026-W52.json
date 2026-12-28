@@ -1,0 +1,408 @@
+{
+  "week": "2026-W52",
+  "range": {
+    "from": "2026-12-21",
+    "to": "2026-12-27"
+  },
+  "collected_at": "2026-12-28T09:23:22+09:00",
+  "sources": {
+    "tver": {
+      "count": 10,
+      "fetched_at": "2026-12-28T09:23:22+09:00"
+    },
+    "netflix": {
+      "url": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv",
+      "count": 0,
+      "fetched_at": "2026-12-28T09:23:22+09:00"
+    },
+    "google_trends": {
+      "timeframe": "now 7-d",
+      "geo": "JP",
+      "count": 10,
+      "fetched_at": "2026-12-28T09:23:22+09:00"
+    },
+    "tmdb": {
+      "attribution": "This product uses the TMDB API and JustWatch data but is not endorsed or certified by TMDB or JustWatch.",
+      "fetched_at": "2026-12-28T09:23:22+09:00"
+    }
+  },
+  "excluded": [],
+  "items": [
+    {
+      "rank": 1,
+      "title": "VIVANT",
+      "source_title": "VIVANT",
+      "broadcaster": "TBS",
+      "composite_score": 65.0,
+      "components": {
+        "A_tver": {
+          "rank": 8,
+          "score": 30.0
+        },
+        "B_netflix": null,
+        "C_trends": 100.0
+      },
+      "tmdb_id": 218038,
+      "matched_title": "VIVANT",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 2,
+        "aired": 14,
+        "total": 25,
+        "uncertain": false
+      },
+      "overview": "丸菱商事に勤める乃木憂助（堺雅人）は、誤送金された１３０億円を取り戻すべく、送金先であるバルカ共和国へ向かった。その後、乃木は誤送金の犯人だと疑われ、１３０億円を取り戻さなければ懲戒解雇の危機に…！そんな中、バルカで爆発に巻き込まれた乃木は、爆破犯に間違えられ、バルカ警察に追われる羽目となる。現地で出会った公安警察の野崎守（阿部寛）と医師の柚木薫（二階堂ふみ）と共に、乃木はバルカを脱出するために奔走する…。果たして乃木は、１３０億円を取り戻すことができるのか？そして、鍵を握る「VIVANT」とは一体何なのか？",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        },
+        {
+          "name": "Amazon Prime Video",
+          "affiliate": "linked"
+        },
+        {
+          "name": "Disney+",
+          "affiliate": "none"
+        },
+        {
+          "name": "Hulu",
+          "affiliate": "pending"
+        },
+        {
+          "name": "U-NEXT",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2023-07-16"
+    },
+    {
+      "rank": 2,
+      "title": "南田南弁護士は天才肌",
+      "source_title": "南田南弁護士は天才肌",
+      "broadcaster": "カンテレ",
+      "composite_score": 55.4,
+      "components": {
+        "A_tver": {
+          "rank": 1,
+          "score": 100.0
+        },
+        "B_netflix": null,
+        "C_trends": 10.8
+      },
+      "tmdb_id": 332713,
+      "matched_title": "南田南弁護士は天才肌",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 10,
+        "total": 11,
+        "uncertain": false
+      },
+      "overview": "芦田愛菜演じる自閉症スペクトラム症の新人弁護士･南田南が、周囲の人々を巻き込みながら弁護士として奮闘するハートフル法廷ドラマ！同僚や友人、家族とのつながりを通して、弁護士として、そして一人の人間として成長していく姿にご注目！",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        }
+      ],
+      "first_air_date": "2026-10-19"
+    },
+    {
+      "rank": 3,
+      "title": "波うららかに、めおと日和",
+      "source_title": "波うららかに、めおと日和",
+      "broadcaster": "フジテレビ",
+      "composite_score": 49.5,
+      "components": {
+        "A_tver": {
+          "rank": 2,
+          "score": 90.0
+        },
+        "B_netflix": null,
+        "C_trends": 9.1
+      },
+      "tmdb_id": 287338,
+      "matched_title": "波うららかに、めおと日和",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 2,
+        "aired": 11,
+        "total": 20,
+        "uncertain": false
+      },
+      "overview": "昭和11年を舞台に交際ゼロ日婚からスタートする歯がゆくも愛らしい\"新婚夫婦の甘酸つばい時間\"を丁寧に描いたハートフル・昭和新婚ラブコメ!\n\n昨今、コスパ・タイバ重視される現代社会\n\nしかし本作は、そんな時代とは打って変わり、新婚夫婦の\"大切なひととき\"を緩やかに紡ぐ\n\nその時間は心地よくもどこか懐かしく・・・\n\n令和の時代だからこそ今見たくなる\n\n心温まる「ハートフル・昭和新婚ラブコメ」がこの春、誕生!",
+      "providers_jp": [
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2025-04-24"
+    },
+    {
+      "rank": 4,
+      "title": "救命病棟24時",
+      "source_title": "救命病棟24時",
+      "broadcaster": "フジテレビ",
+      "composite_score": 47.1,
+      "components": {
+        "A_tver": {
+          "rank": 3,
+          "score": 80.0
+        },
+        "B_netflix": null,
+        "C_trends": 14.2
+      },
+      "tmdb_id": 36409,
+      "matched_title": "救命病棟24時",
+      "match_confidence": "low",
+      "episodes": {
+        "season": 6,
+        "aired": 11,
+        "total": 64,
+        "uncertain": true
+      },
+      "overview": "『救命病棟24時』（きゅうめいびょうとうにじゅうよじ、EMERGENCY ROOM 24HOURS）は、1999年からフジテレビ系で断続的に放送されていた医療ドラマのシリーズ。\n\n救命救急センターを舞台に、外科医・進藤一生と第1シリーズでは配属されたばかりの研修医・小島楓、第2シリーズでは転属間もない心臓外科医・香坂たまきとの葛藤・対立や生命の現場を支えるスタッフたちの戦い、そして患者と家族の交流などを人間性豊かに描いた作品である。\n\n第2シリーズでは学長選挙や出世争い、派閥抗争、院内孤立なども描き、テレビドラマ的なバラエティ要素も取り入れつつ、トリアージや脳死移植を扱った話も挿入された。第3シリーズでは災害医療を描いたものであり東京が大震災に見舞われるという想定シミュレーション要素を取り入れ、第4シリーズでは救命医療の現状を描いたものであり医師不足など救急医療の厳しい現実を取り入れた。また、第1・2シリーズは、本作と同じく江口洋介が主演を務めた「モナリザの微笑」と微妙にリンクしており、進藤と堺（演：杉本哲太）が同じような構図で対決しているシーンが見受けられるほか、特に第2シリーズにはモナリザ関係者が医師役で多数出演している。\n\n全シリーズ通じて主題歌はDREAMS COME TRUEの楽曲が起用され、中村正人は第1・第2シリーズにて音楽を担当している。",
+      "providers_jp": [
+        {
+          "name": "Amazon Prime Video",
+          "affiliate": "linked"
+        },
+        {
+          "name": "Disney+",
+          "affiliate": "none"
+        },
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "1999-01-05"
+    },
+    {
+      "rank": 5,
+      "title": "ダウト－15年目の復讐－",
+      "source_title": "ダウト ‐15年目の復讐‐",
+      "broadcaster": "読売テレビ",
+      "composite_score": 35.1,
+      "components": {
+        "A_tver": {
+          "rank": 4,
+          "score": 70.0
+        },
+        "B_netflix": null,
+        "C_trends": 0.2
+      },
+      "tmdb_id": 334325,
+      "matched_title": "ダウト－15年目の復讐－",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 13,
+        "total": null,
+        "uncertain": true
+      },
+      "overview": "臨床心理士・安堂楓（仁村紗和）は、15年前、“コウモリ”によって両親を殺害された被害者遺族のひとり。彼女自身も両親とともに事件に巻き込まれ、半年間、暗闇の中に監禁されていた。視覚を奪われた極限状態の中、周囲の状況を知るために頼れるのは“音”だけ。その環境で、彼女の聴覚は研ぎ澄まされ、他人のわずかな呼吸の変化や心臓の鼓動まで聞き分けられるほどの、“人並外れた聴力”を持つようになった。事件から15年。彼女はその卓越した“聴力”を武器に、相手のわずかな変化から“心の内を見抜く”臨床心理士として、警察の捜査にも協力している。しかし、その本当の目的は別にあった。“コウモリ”を見つけ出し、復讐を果たすこと――。また彼女には、血のつながらない弟・奥沢雪路（佐藤大樹）がいる。雪路もまた、父親を殺され、“コウモリ”によって人生を狂わされたひとり。「親を殺したコウモリを捕まえ、罪を償わせたい」――その一心で刑事となり、若くして神奈川県警・捜査一課に配属され、捜査の最前線に立っている。コウモリに復讐したい姉。コウモリを捕まえ、罪を償わせたい弟。連続殺人犯“コウモリ”に親を奪われた姉弟。15年の時を経て、止まっていた事件が再び動き出す―総勢20名を超える容疑者候補！嘘にまみれた真実…真犯人“コウモリ”は誰だ！？",
+      "providers_jp": [
+        {
+          "name": "Hulu",
+          "affiliate": "pending"
+        },
+        {
+          "name": "U-NEXT",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-01"
+    },
+    {
+      "rank": 6,
+      "title": "溺愛　～ 実は、最強ヒーロー ～",
+      "source_title": "溺愛　～ 実は、最強ヒーロー ～",
+      "broadcaster": "TOKYO　MX1",
+      "composite_score": 30.0,
+      "components": {
+        "A_tver": {
+          "rank": 5,
+          "score": 60.0
+        },
+        "B_netflix": null,
+        "C_trends": 0.0
+      },
+      "tmdb_id": 335176,
+      "matched_title": "溺愛　～ 実は、最強ヒーロー ～",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 8,
+        "total": null,
+        "uncertain": true
+      },
+      "overview": "物語の舞台はとあるオフィス。ヒロイン・皐月（さつき）は、会社の同僚であり同棲中の彼氏・樹（いつき）から日常的にモラハラを受け、さらに会社の後輩と浮気されていることまで発覚！悲劇のどん底に突き落とされていく……。そんな皐月のもとに現れピンチを救ったのが、社内イチのハイスぺイケメン後輩・藤崎真白（ふじさき・ましろ）！さらに真白は皐月に「ずっと前から好きです」と突然の告白──！？私生活が見えずミステリアスな真白は、以前から皐月のことを密かに“溺愛”していて……クズ彼氏と浮気相手からの卑劣な嫌がらせを、強い正義感とどこまでも一途な愛、そして時には拳で（！？）跳ね返していく、“最強ヒーロー”の物語が幕を開けます！！",
+      "providers_jp": [
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-30"
+    },
+    {
+      "rank": 7,
+      "title": "ライフトレード",
+      "source_title": "ライフトレード",
+      "broadcaster": "テレ東",
+      "composite_score": 25.1,
+      "components": {
+        "A_tver": {
+          "rank": 6,
+          "score": 50.0
+        },
+        "B_netflix": null,
+        "C_trends": 0.1
+      },
+      "tmdb_id": 333359,
+      "matched_title": "ライフトレード",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 12,
+        "total": 12,
+        "uncertain": false
+      },
+      "overview": "客とのトラブル続きで店をクビになり、帰る家もないキャバクラ嬢の黒瀬くろせ杏子きょうこ（アンコ）。\n\n裕福な家庭だが、モラハラ夫と反抗期の娘に怯えて暮らす専業主婦の八代やしろ玲れい（レイ）。\n\n違う人生を歩めたら…他人の人生に羨望を抱いた二人は、ある夜雷に打たれ目が覚めると人格が入れ替わっていた！\n\n戸惑いながらも家に帰らずに済むことに安堵するアンコ（玲）と、裕福な家庭を手に入れて喜ぶレイ（杏子）。\n\n誰にもバレないように、相手に成り替わって生活することになった正反対の二人。自分自身の人生だとうまくいかないことばかりだったのに、別の人生だと生活が好転しだす。だが、二人にはそれぞれ隠している「秘密」があった…。",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        },
+        {
+          "name": "U-NEXT",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-08"
+    },
+    {
+      "rank": 8,
+      "title": "40までにしたい10のこと",
+      "source_title": "40までにしたい10のこと",
+      "broadcaster": "テレ東",
+      "composite_score": 21.5,
+      "components": {
+        "A_tver": {
+          "rank": 7,
+          "score": 40.0
+        },
+        "B_netflix": null,
+        "C_trends": 3.0
+      },
+      "tmdb_id": 292544,
+      "matched_title": "40までにしたい10のこと",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 12,
+        "total": 12,
+        "uncertain": false
+      },
+      "overview": "10年以上恋人なし、気づけばもうすぐ40歳という会社員。彼がふと\"40までにしたい10のこと\"リストを作ったのをきっかけに、意外な恋が始まっていく。",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        },
+        {
+          "name": "Amazon Prime Video",
+          "affiliate": "linked"
+        },
+        {
+          "name": "Hulu",
+          "affiliate": "pending"
+        },
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2025-07-05"
+    },
+    {
+      "rank": 9,
+      "title": "女帝",
+      "source_title": "女帝",
+      "broadcaster": "読売テレビ",
+      "composite_score": 11.3,
+      "components": {
+        "A_tver": {
+          "rank": 9,
+          "score": 20.0
+        },
+        "B_netflix": null,
+        "C_trends": 2.7
+      },
+      "tmdb_id": 334939,
+      "matched_title": "女帝",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 10,
+        "total": null,
+        "uncertain": true
+      },
+      "overview": "立花彩香は熊本で暮らす普通の女子高生。\n\nスナックを営む母親と2人、母子家庭だったが、平凡ながらも幸せな日常を送っていた。\n\nしかし初恋相手の裏切りにより人生が一変する。\n\nそして、その裏切りを金と権力の力で無かったことにしようとする者たち...。\n\n時を同じくして母を病で亡くした彩香は、高校を退学すると熊本を離れ、水商売の世界に身を投じると、自分の人生を踏みにじった権力社会への復讐を誓う。\n\n金も権力も持たない彩香が、女という武器を使い、”夜の世界”に君臨する“女帝”へと成りあがっていく―。\n\n政治家も、実業家も、ヤクザさえも、美貌と知性、そして復讐心で魅了する彩香。\n\nその先にあるのは愛か―。それとも破滅か―。",
+      "providers_jp": [
+        {
+          "name": "U-NEXT",
+          "affiliate": "pending"
+        },
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        },
+        {
+          "name": "TELASA",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-23"
+    },
+    {
+      "rank": 10,
+      "title": "小麦とバターと復讐と",
+      "source_title": "小麦とバターと復讐と",
+      "broadcaster": "カンテレ",
+      "composite_score": 5.3,
+      "components": {
+        "A_tver": {
+          "rank": 10,
+          "score": 10.0
+        },
+        "B_netflix": null,
+        "C_trends": 0.7
+      },
+      "tmdb_id": 334352,
+      "matched_title": "小麦とバターと復讐と",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 12,
+        "total": null,
+        "uncertain": true
+      },
+      "overview": "人気パン教室の先生・ミチル（伊原六花）は、SNSで注目されレシピ本を出版。結婚2年目の夫・賢人はハイスペックで、夢をかなえ、人生のすべてが順風満帆…のはずだった。しかしある夜、夫の賢人とミチルの助手・杉本カナエの裏切りを目撃！2人にだまされていたことを悟った瞬間、不慮の死を遂げてしまう。\n\n目を覚ますと、そこは2年前、賢人にプロポーズされる直前の過去だった。大切なパンのレシピさえ忘れてしまっていたミチルは、復讐と自身の成功を賭けた2回目の人生を歩み始める。そして、2回目の人生で、料理教室の先生・伊能優吾（七五三掛龍也）と再び出会い、高め合っていくうちに——。ミチルは裏切り者たちへの復讐を遂げ、真の幸せを手に入れることができるのか！？",
+      "providers_jp": [
+        {
+          "name": "U-NEXT",
+          "affiliate": "pending"
+        },
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-07"
+    }
+  ]
+}
