@@ -1,0 +1,383 @@
+{
+  "week": "2026-W52",
+  "range": {
+    "from": "2026-12-21",
+    "to": "2026-12-27"
+  },
+  "collected_at": "2026-12-30T12:37:54+09:00",
+  "sources": {
+    "tver": {
+      "count": 10,
+      "fetched_at": "2026-12-30T12:37:54+09:00"
+    },
+    "netflix": {
+      "url": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv",
+      "count": 6,
+      "fetched_at": "2026-12-30T12:37:54+09:00"
+    },
+    "google_trends": {
+      "timeframe": "now 7-d",
+      "geo": "JP",
+      "count": 13,
+      "fetched_at": "2026-12-30T12:37:54+09:00"
+    },
+    "tmdb": {
+      "attribution": "This product uses the TMDB API and JustWatch data but is not endorsed or certified by TMDB or JustWatch.",
+      "fetched_at": "2026-12-30T12:37:54+09:00"
+    }
+  },
+  "excluded": [
+    {
+      "title": "HONEY TRAP",
+      "matched": "Honey Trap",
+      "reason": "手動除外"
+    }
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "title": "VIVANT",
+      "source_title": "VIVANT",
+      "broadcaster": "TBS",
+      "composite_score": 73.3,
+      "components": {
+        "A_tver": {
+          "rank": 3,
+          "score": 80.0
+        },
+        "B_netflix": {
+          "rank": 7,
+          "weeks": 24,
+          "score": 40.0
+        },
+        "C_trends": 100.0
+      },
+      "tmdb_id": 218038,
+      "matched_title": "VIVANT",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 2,
+        "aired": 14,
+        "total": 25,
+        "uncertain": false
+      },
+      "overview": "丸菱商事に勤める乃木憂助（堺雅人）は、誤送金された１３０億円を取り戻すべく、送金先であるバルカ共和国へ向かった。その後、乃木は誤送金の犯人だと疑われ、１３０億円を取り戻さなければ懲戒解雇の危機に…！そんな中、バルカで爆発に巻き込まれた乃木は、爆破犯に間違えられ、バルカ警察に追われる羽目となる。現地で出会った公安警察の野崎守（阿部寛）と医師の柚木薫（二階堂ふみ）と共に、乃木はバルカを脱出するために奔走する…。果たして乃木は、１３０億円を取り戻すことができるのか？そして、鍵を握る「VIVANT」とは一体何なのか？",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        },
+        {
+          "name": "Amazon Prime Video",
+          "affiliate": "linked"
+        },
+        {
+          "name": "Disney+",
+          "affiliate": "none"
+        },
+        {
+          "name": "Hulu",
+          "affiliate": "pending"
+        },
+        {
+          "name": "U-NEXT",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2023-07-16"
+    },
+    {
+      "rank": 2,
+      "title": "南田南弁護士は天才肌",
+      "source_title": "南田南弁護士は天才肌",
+      "broadcaster": "カンテレ",
+      "composite_score": 63.4,
+      "components": {
+        "A_tver": {
+          "rank": 1,
+          "score": 100.0
+        },
+        "B_netflix": {
+          "rank": 3,
+          "weeks": 10,
+          "score": 80.0
+        },
+        "C_trends": 10.3
+      },
+      "tmdb_id": 332713,
+      "matched_title": "南田南弁護士は天才肌",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 11,
+        "total": 11,
+        "uncertain": false
+      },
+      "overview": "芦田愛菜演じる自閉症スペクトラム症の新人弁護士･南田南が、周囲の人々を巻き込みながら弁護士として奮闘するハートフル法廷ドラマ！同僚や友人、家族とのつながりを通して、弁護士として、そして一人の人間として成長していく姿にご注目！",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        }
+      ],
+      "first_air_date": "2026-10-19"
+    },
+    {
+      "rank": 3,
+      "title": "国民クイズ",
+      "source_title": "Quiztopia",
+      "broadcaster": null,
+      "composite_score": 56.0,
+      "components": {
+        "A_tver": null,
+        "B_netflix": {
+          "rank": 1,
+          "weeks": 2,
+          "score": 100.0
+        },
+        "C_trends": 12.1
+      },
+      "tmdb_id": 283220,
+      "matched_title": "国民クイズ",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 8,
+        "total": 8,
+        "uncertain": false
+      },
+      "overview": "舞台はパラレルワールドの日本。「国民クイズ」とは、日本国憲法にて定められた国権の最高機関として位置し、クイズで勝ち残ればどんな願いでも政府によって叶えられるクイズ番組。それぞれが自分の欲望に正直に、【勝てば願いが叶い、負ければ欲望の代償としてそれぞれの願いに見合った罰金、又は過酷な強制労働や徴兵に送られる】という究極のデスゲーム。その司会者であるK井K一（山田孝之）は、持ち前のパフォーマンス力で人々を熱狂の渦へと巻き込んでいた。国民クイズの崩壊を目論む組織がK井K一と接触したその時、彼を中心とした狂乱が幕を開ける…！",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        }
+      ],
+      "first_air_date": "2026-12-17"
+    },
+    {
+      "rank": 4,
+      "title": "波うららかに、めおと日和",
+      "source_title": "波うららかに、めおと日和",
+      "broadcaster": "フジテレビ",
+      "composite_score": 49.0,
+      "components": {
+        "A_tver": {
+          "rank": 2,
+          "score": 90.0
+        },
+        "B_netflix": null,
+        "C_trends": 8.1
+      },
+      "tmdb_id": 287338,
+      "matched_title": "波うららかに、めおと日和",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 2,
+        "aired": 11,
+        "total": 21,
+        "uncertain": false
+      },
+      "overview": "昭和11年を舞台に交際ゼロ日婚からスタートする歯がゆくも愛らしい\"新婚夫婦の甘酸つばい時間\"を丁寧に描いたハートフル・昭和新婚ラブコメ!\n\n昨今、コスパ・タイバ重視される現代社会\n\nしかし本作は、そんな時代とは打って変わり、新婚夫婦の\"大切なひととき\"を緩やかに紡ぐ\n\nその時間は心地よくもどこか懐かしく・・・\n\n令和の時代だからこそ今見たくなる\n\n心温まる「ハートフル・昭和新婚ラブコメ」がこの春、誕生!",
+      "providers_jp": [
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2025-04-24"
+    },
+    {
+      "rank": 5,
+      "title": "鍵のかかった部屋",
+      "source_title": "The Locked Room Murders",
+      "broadcaster": null,
+      "composite_score": 35.8,
+      "components": {
+        "A_tver": null,
+        "B_netflix": {
+          "rank": 4,
+          "weeks": 1,
+          "score": 70.0
+        },
+        "C_trends": 1.5
+      },
+      "tmdb_id": 46084,
+      "matched_title": "鍵のかかった部屋",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 12,
+        "total": 12,
+        "uncertain": false
+      },
+      "overview": "警備会社に勤める榎本径は、鍵やセキュリティの研究に余年がない防犯オタク。そんな彼が弁護士に協力し、数々の密室殺人事件の謎を解明していく。嵐のリーダー、大野智主演によるフジ月9ドラマ。共演に戸田恵梨香、佐藤浩市ら。",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        },
+        {
+          "name": "FOD",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2012-04-16"
+    },
+    {
+      "rank": 6,
+      "title": "笑ゥせぇるすまん",
+      "source_title": "笑ゥせぇるすまん",
+      "broadcaster": "テレ東",
+      "composite_score": 35.1,
+      "components": {
+        "A_tver": {
+          "rank": 4,
+          "score": 70.0
+        },
+        "B_netflix": null,
+        "C_trends": 0.2
+      },
+      "tmdb_id": 346471,
+      "matched_title": "笑ゥせぇるすまん",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 1,
+        "total": 1,
+        "uncertain": false
+      },
+      "overview": "ドーン！喪黒福造が令和に降臨！秋山竜次（ロバート）×宮藤官九郎をはじめ豪華脚本家陣＆俳優陣！ブラックユーモア満載でおくる不朽の名作を全12話分、3夜連続放送!",
+      "providers_jp": [],
+      "first_air_date": "2026-12-29"
+    },
+    {
+      "rank": 7,
+      "title": "ESCAPE それは誘拐のはずだった",
+      "source_title": "ESCAPE　それは誘拐のはずだった",
+      "broadcaster": "日テレ",
+      "composite_score": 30.0,
+      "components": {
+        "A_tver": {
+          "rank": 5,
+          "score": 60.0
+        },
+        "B_netflix": null,
+        "C_trends": 0.0
+      },
+      "tmdb_id": 299799,
+      "matched_title": "ESCAPE それは誘拐のはずだった",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 10,
+        "total": 10,
+        "uncertain": false
+      },
+      "overview": "20歳の誕生日を迎えた八神製薬の社長令嬢・八神結以は、バースデーパーティーを開くが、終了後に控室に戻ると主犯格の斎藤丈治が率いる誘拐犯グループの3人に誘拐される。\n\n山間の空き家に逃走するが、結以に付けられていたGPSを頼りに社長秘書の万代詩乃が乗り込んでくると、丈治はグループの1人である林田大介に結以を任せて逃走させて足止めするも、持病の心臓発作で倒れて亡くなってしまう。\n\n計画が中止した大介は結以が信頼できる人物のいる宇都宮へと逃亡する途中で、互いを「ハチ」と「リンダ」と呼び合うことにする。",
+      "providers_jp": [
+        {
+          "name": "Hulu",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2025-10-08"
+    },
+    {
+      "rank": 8,
+      "title": "LOST10",
+      "source_title": "LOST10",
+      "broadcaster": null,
+      "composite_score": 27.1,
+      "components": {
+        "A_tver": null,
+        "B_netflix": {
+          "rank": 6,
+          "weeks": 11,
+          "score": 50.0
+        },
+        "C_trends": 4.2
+      },
+      "tmdb_id": 329490,
+      "matched_title": "LOST10",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 10,
+        "total": 10,
+        "uncertain": false
+      },
+      "overview": "物語の舞台は、北海道の壮大で過酷な大自然。登山ツアー中に起こった遭難事故、通称「支樺岳事件」の真相を追うことから、すべては始まる。食い違う関係者の証言、裏切り、巨大権力、試される絆･･････幾重もの「ロスト」から導き出される真実から、彼らは何を掴み取るのか――？",
+      "providers_jp": [
+        {
+          "name": "Netflix",
+          "affiliate": "none"
+        }
+      ],
+      "first_air_date": "2026-10-16"
+    },
+    {
+      "rank": 9,
+      "title": "ダウト－15年目の復讐－",
+      "source_title": "ダウト ‐15年目の復讐‐",
+      "broadcaster": "読売テレビ",
+      "composite_score": 25.1,
+      "components": {
+        "A_tver": {
+          "rank": 6,
+          "score": 50.0
+        },
+        "B_netflix": null,
+        "C_trends": 0.2
+      },
+      "tmdb_id": 334325,
+      "matched_title": "ダウト－15年目の復讐－",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 1,
+        "aired": 13,
+        "total": null,
+        "uncertain": true
+      },
+      "overview": "臨床心理士・安堂楓（仁村紗和）は、15年前、“コウモリ”によって両親を殺害された被害者遺族のひとり。彼女自身も両親とともに事件に巻き込まれ、半年間、暗闇の中に監禁されていた。視覚を奪われた極限状態の中、周囲の状況を知るために頼れるのは“音”だけ。その環境で、彼女の聴覚は研ぎ澄まされ、他人のわずかな呼吸の変化や心臓の鼓動まで聞き分けられるほどの、“人並外れた聴力”を持つようになった。事件から15年。彼女はその卓越した“聴力”を武器に、相手のわずかな変化から“心の内を見抜く”臨床心理士として、警察の捜査にも協力している。しかし、その本当の目的は別にあった。“コウモリ”を見つけ出し、復讐を果たすこと――。また彼女には、血のつながらない弟・奥沢雪路（佐藤大樹）がいる。雪路もまた、父親を殺され、“コウモリ”によって人生を狂わされたひとり。「親を殺したコウモリを捕まえ、罪を償わせたい」――その一心で刑事となり、若くして神奈川県警・捜査一課に配属され、捜査の最前線に立っている。コウモリに復讐したい姉。コウモリを捕まえ、罪を償わせたい弟。連続殺人犯“コウモリ”に親を奪われた姉弟。15年の時を経て、止まっていた事件が再び動き出す―総勢20名を超える容疑者候補！嘘にまみれた真実…真犯人“コウモリ”は誰だ！？",
+      "providers_jp": [
+        {
+          "name": "Hulu",
+          "affiliate": "pending"
+        },
+        {
+          "name": "U-NEXT",
+          "affiliate": "pending"
+        }
+      ],
+      "first_air_date": "2026-10-01"
+    },
+    {
+      "rank": 10,
+      "title": "救命病棟24時（第3シリーズ）",
+      "source_title": "救命病棟24時（第3シリーズ）",
+      "broadcaster": "フジテレビ",
+      "composite_score": 20.0,
+      "components": {
+        "A_tver": {
+          "rank": 7,
+          "score": 40.0
+        },
+        "B_netflix": null,
+        "C_trends": 0.0
+      },
+      "tmdb_id": null,
+      "matched_title": "救命病棟24時（第3シリーズ）",
+      "match_confidence": "ok",
+      "episodes": {
+        "season": 3,
+        "aired": 11,
+        "total": 11,
+        "uncertain": false
+      },
+      "overview": "国際人道支援の現場から帰国した医師・進藤一生が、東都中央病院で小島楓と再会した直後、首都圏を襲う大地震に見舞われる。ライフラインが途絶えた病院で、限られた医療資源の中「一人でも多くの命を救う」ためのトリアージに挑む災害医療ドラマ（2005年1〜3月放送）。",
+      "providers_jp": [],
+      "first_air_date": ""
+    }
+  ]
+}

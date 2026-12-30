@@ -20,12 +20,12 @@
 - 社長: 出典確認、考察のファクトチェック、公開
 - フォルダ: `dev/2-cars/`
 
-### 開発3部 — ドラマランキング & AI考察【今期MVP】
-- 成果物: 週次・無料note（マガジン）+ VOD（A8）アフィリンク
+### 開発3部 — ドラマランキング & AI考察【2026-W52で終了】
+- 状態: **終了**（2026-12-30）。2026-W52号をもって最終回。GitHub Actions
+  `drama-weekly.yml` の自動収集スケジュール、cloud scheduled task
+  `drama-weekly-analysis`（分析執筆）とも停止済み
+- 成果物（終了時点）: 週次・無料note（マガジン）+ VOD（A8）アフィリンク
 - エージェント: `ranking-writer`
-- 頻度: 毎週（曜日は `dev/3-drama/README.md` で固定）
-- 自動化: ランキング収集→表整形→考察ドラフト→SNS文面（3〜5本）
-- 社長: 出典確認、ネタバレ配慮、公開
 - フォルダ: `dev/3-drama/`
 
 ### 開発4部 — エリア別温泉宿ランキング & AI考察
@@ -100,7 +100,6 @@
 | 毎日 | マーケ | Threads 2本 | `sop/`（後日追加） |
 | 月曜 | 経営 | 週次締め・KPI更新・今週の優先決定 | `sop/weekly-close.md` |
 | 月曜 | 企画 | ネタ候補の棚卸し | `planning/README.md` |
-| 週次(曜日固定) | 開発3部 | ドラマnote 1本 | `sop/ranking-magazine-workflow.md` |
 | 隔週〜週次 | 開発5部 | 金融マンガ 1話 | `sop/manga-episode-workflow.md` |
 | 月初 | 開発2部 | 車ランキングnote 1本 | `sop/ranking-magazine-workflow.md` |
 | 月初 | 開発6部 | 資産クラス月間リターンnote 1本 | `sop/ranking-magazine-workflow.md` |

@@ -10,7 +10,6 @@
 ## 🔁 毎週の定例（くり返し・消さない）
 
 - [ ] **月曜**: 週次締め（`sop/weekly-close.md`）→ KPI更新 → STATE.md 更新 → `planning/ideas.md` 棚卸し
-- [ ] **月曜**: 開発3部 — Action＋`/schedule`ルーチンが `drama/auto-collect` に分析入りPRを用意する → 社長はレビュー → note公開（`published/` 記録・PRマージ）→ Threads/IG告知
 - [ ] **毎日**: Threads 2本（`marketing/threads/queue.md` から）
 - [ ] 開発5部 — 1話ずつ制作（脚本は依頼済みが先行。コマ生成＋Canva＋公開）
 
@@ -438,6 +437,13 @@
 
 ## ✅ 完了ログ（直近のみ）
 
+- [x] 2026-12-30 開発3部（ドラマランキング）終了を決定。2026-W52号が最終回。
+      GitHub Actions `drama-weekly.yml` の自動収集スケジュール（毎週月曜6:00 JST）を停止
+      （`schedule`トリガーを削除、`workflow_dispatch`のみ残置）。cloud scheduled task
+      `drama-weekly-analysis`（毎週月曜8:30 JST、`trig_01NSjEFvcB9YmbPstbaWC8s8`）も
+      `enabled: false`に更新。`CLAUDE.md`・`docs/org.md`の部門表・定期業務カレンダーから
+      開発3部の週次記載を削除（削除はできないため無効化。削除するには
+      https://claude.ai/code/routines で社長が操作）
 - [x] 2026-09-05 開発4部 新設。独自採点＝楽天トラベル＋じゃらん評価の単純平均、口コミは体験談化せず
       第三者要約、と方針確定（`docs/decisions/0004-onsen-ranking-methodology.md`）。scaffold一式作成
 - [x] 2026-09-05 会社全体 開発1部カタログを実態に合わせて訂正

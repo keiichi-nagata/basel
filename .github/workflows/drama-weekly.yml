@@ -1,10 +1,8 @@
 name: drama-weekly
 
-# 毎週月曜 06:00 JST（= 日曜 21:00 UTC）に週次データを収集し、
-# レビュー用のプルリクを開く。手動実行も可（Actions タブ → Run workflow）。
+# 開発3部（ドラマランキング）は2026-W52で終了。自動の週次スケジュールは停止済み
+# （2026-12-30）。手動実行のみ可能（Actions タブ → Run workflow）。
 on:
-  schedule:
-    - cron: "0 21 * * 0"
   workflow_dispatch:
 
 permissions:
